@@ -26,4 +26,4 @@ New-Item -ItemType Directory -Path $destDir -Force | Out-Null
 $dest = Join-Path $destDir "$Id.lua"
 
 Invoke-WebRequest -Uri $url -OutFile $dest -UseBasicParsing
-Write-Host "Downloaded: $dest"
+Write-Host "appid $Id berhasil di inject  ke steam"
